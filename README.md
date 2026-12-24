@@ -1,6 +1,9 @@
 # Discord embed
 
 <!-- TECH_STACK:START layout="inline" -->
+<p>
+  <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" vspace="4" hspace="3"></a>
+</p>
 <!-- TECH_STACK:END -->
 
 EmbedGenerator is a free, open-source, extensible bot for Discord servers, built on top of <a href="https://github.com/DisnakeDev/disnake">disnake.py</a>.
